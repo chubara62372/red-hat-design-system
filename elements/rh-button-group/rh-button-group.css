@@ -1,0 +1,13 @@
+:host {
+  display: inline-flex;
+  gap: var(--rh-space-sm, 0.5rem);
+}
+::slotted(rh-button),
+::slotted(button) {
+  margin: 0;
+}
+::slotted(rh-button[icon]:not([label])),
+::slotted(button[icon-only]) {
+  --rh-button-min-width: 36px;
+  --rh-button-padding: 0.25rem;
+}

@@ -1,0 +1,38 @@
+<title>rh-button-group Demo</title>
+<link rel="stylesheet" href="global.css">
+  <link rel="stylesheet" href="default-theme.css">
+
+
+<rh-button-group role="toolbar">
+    <rh-button variant="secondary" icon="edit"></rh-button>
+    <rh-button variant="secondary" icon="copy"></rh-button>
+    <rh-button variant="secondary" icon="delete"></rh-button>
+    <rh-button variant="secondary" icon="undo"></rh-button>
+  </rh-button-group>
+
+<rh-button-group class="turquoise" role="group">
+    <rh-button variant="primary">Save</rh-button>
+    <rh-button variant="secondary">Cancel</rh-button>
+    <rh-button variant="tertiary">More</rh-button>
+  </rh-button-group>
+
+<script type="module">
+  import '@rhds/elements/rh-button-group/rh-button-group.js';
+  import '@rhds/elements/rh-button/rh-button.js';  
+</script>
+
+<style>
+    body {
+      font-family: RedHatText, Arial, sans-serif;
+      padding: 2rem;
+    }
+    h1 {
+      margin-bottom: 1rem;
+    }
+    rh-button-group {
+      display: inline-flex;
+      gap: 0.5rem;
+      margin-bottom: 2rem;
+    }
+</style>
+
