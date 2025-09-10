@@ -1,6 +1,6 @@
-<!-- {% renderOverview %} -->
+<!-- {% renderOverview %}
   <rh-button-group></rh-button-group>
-<!-- {% endrenderOverview %} -->
+{% endrenderOverview %}
 
 {% band header="Usage" %}{% endband %}
 
@@ -14,4 +14,4 @@
 
 {% renderCssCustomProperties %}{% endrenderCssCustomProperties %}
 
-{% renderCssParts %}{% endrenderCssParts %}
+{% renderCssParts %}{% endrenderCssParts %} -->
